@@ -1,0 +1,7 @@
+{
+  "name": "gina-lp",
+  "private": true,
+  "scripts": {
+    "dev": "npx vite --open"
+  }
+}

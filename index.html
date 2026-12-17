@@ -1,0 +1,1343 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gina Cozma — Consultant imobiliar independent în București</title>
+<meta name="claude:search" content="Landing page pentru un consultant imobiliar independent din București, cu servicii de vânzare, cumpărare și închiriere pentru românii din țară și străinătate. Pagina are meniu, secțiuni de servicii, testimoniale, despre, întrebări frecvente și contact pe WhatsApp, în tonuri de crem și burgund. Site de prezentare imobiliar.">
+<meta name="description" content="Îi ajut pe românii din țară și străinătate să cumpere, să vândă sau să închirieze proprietăți în București, prin reprezentare completă și exclusivă.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --cream: #f5ede4;
+  --cream-2: #efe4d6;
+  --cream-3: #fbf7f1;
+  --cream-dark: var(--burgundy);
+  --cream-hero: #fbf7f1;
+  --burgundy: #531c33;
+  --burgundy-ink: #3e1426;
+  --champagne: #d7aa90;
+  --line: rgba(83,28,51,0.14);
+  --white: #ffffff;
+  --font-display: 'Fraunces', serif;
+  --font-serif: 'Fraunces', serif;
+  --font-sans: 'Inter', sans-serif;
+  --grid-max: 1440px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; scroll-padding-top: 76px; }
+@media (max-width: 900px) { html { scroll-padding-top: 64px; } }
+
+body {
+  font-family: var(--font-sans);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--burgundy-ink);
+  background: var(--cream-3);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+img { max-width: 100%; display: block; }
+a { color: inherit; }
+button { font-family: inherit; cursor: pointer; border: none; background: none; color: inherit; }
+ul, ol { list-style: none; }
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  line-height: 1.02;
+  letter-spacing: -0.025em;
+  font-variation-settings: 'opsz' 144;
+}
+
+.italic {
+  font-style: italic;
+  font-family: var(--font-serif);
+  font-weight: 400;
+  letter-spacing: -0.015em;
+  color: var(--burgundy);
+  opacity: 0.78;
+}
+
+/* Underline accent SVG wrapper */
+.accent {
+  position: relative;
+  display: inline-block;
+  white-space: nowrap;
+  font-style: italic;
+  font-family: var(--font-serif);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  color: var(--burgundy);
+  opacity: 0.78;
+}
+.accent svg {
+  position: absolute;
+  left: -3%;
+  bottom: -8px;
+  width: 106%;
+  height: 14px;
+  overflow: visible;
+}
+
+/* ── Container ── */
+.container {
+  width: 100%;
+  max-width: var(--grid-max);
+  margin: 0 auto;
+  padding: 0 56px;
+}
+.container-wide { padding: 0 32px; }
+
+/* ── CTA button ── */
+.cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: var(--cream);
+  background: var(--burgundy);
+  padding: 14px 26px;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: background 300ms ease, transform 300ms ease;
+  box-shadow: 0 1px 2px rgba(83,28,51,0.08);
+}
+.cta:hover { background: var(--burgundy-ink); transform: translateY(-1px); box-shadow: 0 4px 12px rgba(83,28,51,0.18); }
+.cta:focus-visible { outline: 2px solid var(--champagne); outline-offset: 3px; }
+.cta .arr {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 16px; height: 16px;
+  transition: transform 300ms ease;
+}
+.cta:hover .arr { transform: translate(2px,-2px); }
+
+.cta-ghost {
+  background: transparent;
+  color: var(--burgundy);
+  border: 1px solid var(--burgundy);
+}
+.cta-ghost:hover { background: var(--burgundy); color: var(--cream); }
+
+.cta-note {
+  display: block;
+  margin-top: 16px;
+  font-size: 13px;
+  color: var(--burgundy);
+  opacity: 0.55;
+}
+
+/* ── Reveal ── */
+.js .reveal { opacity: 0; transform: translateY(12px); transition: opacity 700ms ease, transform 700ms ease; }
+.js .reveal.visible { opacity: 1; transform: translateY(0); }
+@media (prefers-reduced-motion: reduce) { .js .reveal { opacity: 1; transform: none; transition: none; } }
+/* Fără JavaScript (ex. previzualizarea de fișiere pe iPhone): tot conținutul rămâne vizibil */
+
+
+/* ══════════════════════════════════════════
+   NAV
+   ══════════════════════════════════════════ */
+.site-nav {
+  position: sticky; top: 0; z-index: 100;
+  background: rgba(251,247,241,0.92);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+}
+.site-nav .container {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  height: 76px;
+  gap: 32px;
+}
+.site-nav .nav-wordmark { justify-self: start; }
+.site-nav .nav-wa-wrap { justify-self: end; }
+.nav-wordmark {
+  font-family: var(--font-serif); font-size: 24px; font-weight: 500;
+  text-decoration: none; color: var(--burgundy); letter-spacing: -0.01em;
+}
+.nav-links { display: flex; align-items: center; gap: 44px; justify-self: center; }
+.nav-links > a {
+  font-size: 12px; font-weight: 500; letter-spacing: 0.14em;
+  text-transform: uppercase; text-decoration: none;
+  transition: color 200ms ease;
+}
+.nav-links > a:hover { opacity: 0.6; }
+.nav-links > a:focus-visible { outline: 2px solid var(--champagne); outline-offset: 4px; }
+.nav-wa {
+  padding: 11px 20px; border: 1px solid var(--burgundy);
+  background: var(--burgundy); color: var(--cream)!important;
+  border-radius: 8px;
+  text-decoration: none!important;
+  font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase;
+  display: inline-block;
+  transition: background 250ms ease, transform 250ms ease, box-shadow 250ms ease;
+  box-shadow: 0 1px 2px rgba(83,28,51,0.08);
+}
+.nav-wa:hover { background: var(--burgundy-ink); transform: translateY(-1px); box-shadow: 0 4px 10px rgba(83,28,51,0.18); }
+
+.hamburger { display: none; flex-direction: column; gap: 5px; padding: 8px; }
+.hamburger span { display: block; width: 22px; height: 1.5px; background: var(--burgundy); transition: transform 300ms ease, opacity 300ms ease; }
+
+.mobile-menu {
+  display: none; flex-direction: column;
+  position: absolute; top: 100%; left: 0; right: 0;
+  height: calc(100vh - 64px); height: calc(100dvh - 64px);
+  padding: 8px 24px 32px; background: #fff; overflow-y: auto;
+}
+.nav-toggle { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
+.hamburger { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.nav-toggle:checked ~ .mobile-menu { display: flex; }
+.site-nav:has(.nav-toggle:checked) { background: #fff; }
+body:has(.nav-toggle:checked) { overflow: hidden; }
+.nav-toggle:checked ~ .container .hamburger span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
+.nav-toggle:checked ~ .container .hamburger span:nth-child(2) { opacity: 0; }
+.nav-toggle:checked ~ .container .hamburger span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
+.mobile-menu a {
+  font-family: var(--font-serif); font-size: 30px; font-weight: 500; letter-spacing: -0.02em;
+  text-decoration: none; color: var(--burgundy);
+  padding: 20px 0; border-bottom: 1px solid var(--line);
+  display: flex; align-items: center; justify-content: center; text-align: center;
+}
+.mobile-menu .mm-wa {
+  align-self: center; border: 0; gap: 10px;
+  background: var(--burgundy); color: #fff; border-radius: 10px;
+  font-family: var(--font-sans); font-size: 15px; font-weight: 500; letter-spacing: 0.01em; padding: 15px 26px;
+}
+.mm-links { margin: auto 0; display: flex; flex-direction: column; }
+.mm-links a:first-child { border-top: 1px solid var(--line); }
+.mobile-menu .mm-wa svg { width: 14px; height: 14px; }
+.mm-note { margin-top: 12px; text-align: center; font-size: 13px; opacity: 0.6; }
+
+/* ══════════════════════════════════════════
+   HERO
+   ══════════════════════════════════════════ */
+.hero { padding: 40px 0 24px; position: relative; overflow: hidden; }
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+.hero-eyebrow {
+  display: flex; align-items: center; gap: 14px;
+  font-size: 11px; font-weight: 500; letter-spacing: 0.22em;
+  text-transform: uppercase; opacity: 0.7;
+  margin-bottom: 24px;
+}
+.hero-eyebrow::before {
+  content: ''; width: 36px; height: 1px; background: var(--burgundy); opacity: 0.4;
+}
+.hero h1 {
+  font-size: clamp(40px, 4.2vw, 62px);
+  line-height: 1.02;
+  letter-spacing: -0.03em;
+  margin-bottom: 24px;
+  font-weight: 500;
+}
+.hero h1 .block { display: block; }
+.hero-body {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 28px;
+  max-width: 52ch;
+}
+.hero-body strong { font-weight: 600; }
+
+.hero-portrait-wrap {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  justify-self: center;
+}
+.hero-portrait {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4/5;
+}
+.hero-arch {
+  position: absolute; left: 6%; right: 6%; top: 16%; bottom: 0;
+  background: var(--burgundy);
+  border-radius: 50% 50% 20px 20px / 42% 42% 20px 20px;
+}
+.hero-arch-line {
+  position: absolute; left: 6%; right: 6%; top: 16%; bottom: 0;
+  transform: translate(16px, -16px);
+  border: 1px solid var(--champagne);
+  border-radius: 50% 50% 20px 20px / 42% 42% 20px 20px;
+  opacity: 0.8;
+}
+.hero-portrait img {
+  position: absolute; bottom: 0; left: 50%;
+  height: 100%; width: auto; max-width: none;
+  transform: translateX(-50%);
+  border-radius: 0 0 20px 20px;
+}
+.hero-portrait-placeholder {
+  position: absolute; inset: 0;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--burgundy); opacity: 0.35;
+}
+
+/* Stat row */
+.stat-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+  padding: 20px 0 20px;
+  border-top: 1px solid var(--line);
+  margin-top: 32px;
+}
+.stat-item { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 10px; }
+.stat-label {
+  display: flex; align-items: center; justify-content: center; gap: 10px;
+  font-size: 11px; font-weight: 700; letter-spacing: 0.18em;
+  text-transform: uppercase; opacity: 0.85;
+  color: var(--burgundy);
+}
+.stat-label::before {
+  content: ''; width: 6px; height: 6px; border-radius: 50%;
+  background: var(--burgundy);
+  opacity: 0.5;
+}
+.stat-figure {
+  font-family: var(--font-display);
+  font-size: 38px;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  margin-top: 4px;
+  font-weight: 500;
+  color: var(--burgundy);
+}
+.stat-figure .unit { font-size: 32px; font-style: italic; margin-left: 4px; font-weight: 400; letter-spacing: -0.025em; color: var(--burgundy); opacity: 1; }
+.stat-figure .italic { font-size: 38px; letter-spacing: -0.025em; color: var(--burgundy); opacity: 1; }
+.stat-text { font-size: 13px; line-height: 1.5; }
+.stat-text { font-size: 14px; line-height: 1.5; opacity: 0.8; max-width: 24ch; }
+
+/* ══════════════════════════════════════════
+   SECTION 2 — DIASPORA
+   ══════════════════════════════════════════ */
+.s2 { padding: 44px 0; background: var(--cream); position: relative; }
+.s2-grid {
+  display: block;
+}
+.s2-tag {
+  font-size: 11px; font-weight: 500; letter-spacing: 0.22em;
+  text-transform: uppercase; opacity: 0.7;
+  padding-top: 12px;
+  border-top: 1px solid var(--burgundy);
+  display: inline-block;
+  padding-right: 60px;
+}
+.s2 h2 {
+  font-size: clamp(34px, 4vw, 54px);
+  margin-bottom: 22px;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+}
+.s2 h2 .accent-italic { font-style: italic; color: var(--burgundy); }
+.s2 p { font-size: 17px; line-height: 1.65; margin-bottom: 18px; max-width: 58ch; }
+.s2 p:last-of-type { margin-bottom: 32px; }
+.s2 p strong { font-weight: 600; }
+
+/* ══════════════════════════════════════════
+   SECTION 3 — SERVICES
+   ══════════════════════════════════════════ */
+.s3 { padding: 44px 0; }
+.s3-header {
+  margin-bottom: 28px;
+  max-width: 820px;
+}
+.s3-header h2 { margin-bottom: 20px; }
+.s3-header h2 {
+  font-size: clamp(34px, 4vw, 54px);
+  letter-spacing: -0.03em;
+  line-height: 1.02;
+}
+.s3-sub { font-size: 17px; max-width: 48ch; }
+.services-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 56px;
+  align-items: stretch;
+}
+.service-col {
+  padding: 0;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+.service-col .service-text { flex: 1; }
+.service-num { display: none; }
+.service-title {
+  font-family: var(--font-display);
+  font-size: 28px;
+  line-height: 1.1;
+  margin-bottom: 18px;
+  letter-spacing: -0.01em;
+  font-weight: 600;
+}
+.service-text {
+  font-size: 15px; line-height: 1.65; margin-bottom: 24px;
+}
+.service-text strong { font-weight: 600; }
+.service-link {
+  font-size: 12px; font-weight: 500; letter-spacing: 0.1em;
+  text-transform: uppercase; text-decoration: none;
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 10px 18px;
+  border: 1px solid var(--burgundy);
+  border-radius: 8px;
+  align-self: flex-start;
+  margin-top: auto;
+  transition: background 250ms ease, color 250ms ease;
+}
+.service-link:hover { background: var(--burgundy); color: var(--cream); }
+.service-link:focus-visible { outline: 2px solid var(--champagne); outline-offset: 4px; }
+.service-link svg { width: 12px; height: 12px; }
+
+/* ══════════════════════════════════════════
+   SECTION 4 — TESTIMONIALS
+   ══════════════════════════════════════════ */
+.s4 { padding: 44px 0; background: var(--cream-dark); }
+.s4-header { margin-bottom: 28px; max-width: 760px; }
+.s4-header h2 { font-size: clamp(34px, 4vw, 54px); letter-spacing: -0.03em; line-height: 1.02; }
+.s4 { color: var(--cream); }
+.s4-header h2 { color: var(--cream); }
+.s4-header h2 .italic { color: var(--cream); opacity: 0.7; }
+.s4 .testimonial-card { color: var(--burgundy); border-color: transparent; box-shadow: 0 1px 0 rgba(0,0,0,0.04), 0 18px 40px -24px rgba(0,0,0,0.45); }
+.s4 .carousel-count { color: var(--cream); opacity: 0.75; }
+.s4 .carousel-btn { border-color: rgba(245,232,220,0.55); color: var(--cream); }
+.s4 .carousel-btn:hover:not(:disabled) { background: var(--cream); color: var(--burgundy); border-color: var(--cream); }
+
+.carousel-wrap { position: relative; }
+.carousel-track {
+  display: flex;
+  align-items: flex-start;
+  overflow-x: auto;
+  overflow-y: hidden;
+  transition: height 350ms ease;
+  scroll-snap-type: x mandatory;
+  gap: 32px;
+  padding-bottom: 4px;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  cursor: grab;
+}
+.carousel-track:active { cursor: grabbing; }
+.carousel-track::-webkit-scrollbar { display: none; }
+
+.testimonial-card {
+  flex: 0 0 min(380px, 85vw);
+  scroll-snap-align: start;
+  background: var(--cream-3);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.tc-top {
+  padding: 24px 24px 0;
+}
+.tc-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px; font-weight: 600; letter-spacing: 0.02em;
+  padding: 10px 16px;
+  background: var(--burgundy); color: var(--cream);
+  border-radius: 999px;
+}
+.tc-badge::before {
+  content: '';
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--cream);
+}
+.tc-body { padding: 18px 24px 24px; display: flex; flex-direction: column; flex: 1; }
+.tc-property {
+  font-family: var(--font-serif);
+  font-size: 17px;
+  margin-bottom: 14px;
+  letter-spacing: -0.01em;
+  font-weight: 500;
+  color: var(--burgundy);
+}
+.tc-text {
+  font-size: 14px; line-height: 1.6; margin-bottom: 18px;
+  flex: 1;
+  font-style: italic;
+  opacity: 0.88;
+}
+.tc-name {
+  font-size: 11px; font-weight: 600; letter-spacing: 0.1em;
+  text-transform: uppercase; opacity: 0.55;
+  padding-bottom: 16px; border-bottom: 1px solid var(--line);
+  margin-bottom: 14px;
+}
+.tc-note {
+  font-size: 13px; line-height: 1.55;
+  background: rgba(83,28,51,0.07);
+  border: 1px solid rgba(83,28,51,0.16);
+  padding: 14px 16px;
+  border-radius: 12px;
+  margin: 0 -4px -4px;
+}
+.tc-note strong { font-weight: 700; color: var(--burgundy); opacity: 1; letter-spacing: 0.08em; text-transform: uppercase; font-size: 10px; display: block; margin-bottom: 4px; }
+
+.tc-pair .tc-body { padding-top: 24px; gap: 22px; }
+.tc-entry { display: flex; flex-direction: column; }
+.tc-entry .tc-badge { align-self: flex-start; margin-bottom: 14px; }
+.tc-entry .tc-text { flex: 0; }
+.tc-entry + .tc-entry { padding-top: 22px; border-top: 1px solid var(--line); }
+.carousel-nav {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-top: 16px;
+}
+.carousel-nav-left { display: flex; align-items: center; gap: 16px; }
+.carousel-count {
+  font-family: var(--font-serif); font-style: italic;
+  font-size: 14px; opacity: 0.6;
+}
+.carousel-btns { display: flex; gap: 12px; }
+.carousel-btn:disabled { opacity: 0.3; cursor: default; }
+.carousel-btn {
+  width: 52px; height: 52px;
+  border: 1px solid var(--burgundy);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--burgundy);
+  transition: background 250ms ease, color 250ms ease;
+}
+.carousel-btn:hover { background: var(--burgundy); color: var(--cream); }
+.carousel-btn:focus-visible { outline: 2px solid var(--champagne); outline-offset: 3px; }
+.carousel-btn svg { width: 14px; height: 14px; }
+
+/* ══════════════════════════════════════════
+   SECTION 5 — ROADMAP
+   ══════════════════════════════════════════ */
+.s5 { padding: 44px 0; }
+.s5-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px 64px;
+  align-items: start;
+}
+.s5-left {
+  position: sticky;
+  top: 100px;
+}
+.s5-left h2 {
+  font-size: clamp(34px, 4vw, 54px);
+  letter-spacing: -0.03em;
+  line-height: 1.02;
+}
+.roadmap {}
+.roadmap-step {
+  display: grid;
+  grid-template-columns: 56px 1fr;
+  gap: 20px;
+  padding: 22px 0;
+  align-items: start;
+}
+.roadmap-left {
+  display: flex; flex-direction: column; gap: 8px;
+}
+.roadmap-num {
+  font-family: var(--font-serif);
+  font-size: 68px;
+  line-height: 0.9;
+  color: var(--burgundy);
+  letter-spacing: -0.02em;
+  font-style: italic;
+  font-weight: 400;
+}
+.roadmap-step-label {
+  font-size: 10px; font-weight: 500; letter-spacing: 0.2em;
+  text-transform: uppercase; opacity: 0.55;
+}
+.roadmap-title {
+  font-family: var(--font-display);
+  font-size: 26px; line-height: 1.15;
+  letter-spacing: -0.02em;
+  margin-bottom: 14px;
+  font-weight: 500;
+}
+.roadmap-text { font-size: 16px; line-height: 1.65; max-width: 60ch; }
+
+.s5-cta { margin-top: 28px; }
+
+/* ══════════════════════════════════════════
+   SECTION 6 — ABOUT
+   ══════════════════════════════════════════ */
+.s6 { padding: 48px 0; background: var(--burgundy); color: var(--cream); }
+.s6-grid {
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  gap: 64px;
+  align-items: start;
+}
+.s6-portrait-wrap { position: sticky; top: 100px; }
+.s6-portrait {
+  width: 100%;
+  aspect-ratio: 3/4;
+  overflow: hidden;
+  background: var(--cream-2);
+  position: relative;
+  border-radius: 20px;
+}
+.s6-portrait img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+.s6-portrait-placeholder {
+  position: absolute; inset: 0;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--burgundy); opacity: 0.4;
+}
+.s6-tag {
+  font-size: 11px; font-weight: 500; letter-spacing: 0.22em;
+  text-transform: uppercase; opacity: 0.6;
+  padding-top: 12px; border-top: 1px solid rgba(245,237,228,0.3);
+  display: inline-block; padding-right: 40px; margin-bottom: 24px;
+  color: var(--cream);
+}
+.s6 h2 {
+  font-size: clamp(34px, 4vw, 54px);
+  margin-bottom: 28px;
+  letter-spacing: -0.03em;
+  line-height: 1.02;
+  color: var(--cream);
+}
+.s6 h2 .italic { color: var(--cream); opacity: 0.7; }
+.s6-text {
+  font-size: 16px; line-height: 1.65; margin-bottom: 16px;
+  max-width: 60ch; color: var(--cream); opacity: 0.9;
+}
+.s6-credentials {
+  margin-top: 32px;
+  padding: 32px 36px;
+  background: var(--burgundy-ink);
+  border: 1px solid rgba(245,237,228,0.14);
+  border-radius: 20px;
+}
+.s6-credentials-title {
+  font-family: var(--font-serif); font-style: italic;
+  font-size: 22px; margin-bottom: 20px;
+  color: var(--cream);
+  opacity: 0.75;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+.s6-credentials ul { display: flex; flex-direction: column; gap: 14px; }
+.s6-credentials li {
+  padding-left: 24px; position: relative;
+  font-size: 15px; line-height: 1.6; color: var(--cream); opacity: 0.9;
+}
+.s6-credentials li::before {
+  content: '—'; position: absolute; left: 0; top: 0;
+  color: var(--cream); opacity: 0.5;
+}
+
+/* ══════════════════════════════════════════
+   SECTION 7 — FAQ
+   ══════════════════════════════════════════ */
+.s7 { padding: 44px 0; }
+.s7-header { margin-bottom: 24px; max-width: 760px; }
+.s7-header h2 {
+  font-size: clamp(34px, 4vw, 54px);
+  letter-spacing: -0.03em;
+  line-height: 1.02;
+  margin-bottom: 16px;
+}
+.s7-intro { font-size: 17px; max-width: 62ch; }
+
+.faq-tabs {
+  display: flex; gap: 48px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 20px;
+}
+.faq-tab {
+  font-family: var(--font-sans);
+  font-size: 12px; font-weight: 500; letter-spacing: 0.16em;
+  text-transform: uppercase;
+  padding: 18px 0;
+  color: var(--burgundy);
+  opacity: 0.4;
+  position: relative; cursor: pointer;
+  transition: opacity 200ms ease;
+}
+.faq-tab::after {
+  content: ''; position: absolute; bottom: -1px; left: 0; right: 0;
+  height: 2px; background: var(--burgundy);
+  transform: scaleX(0); transform-origin: left;
+  transition: transform 300ms ease;
+}
+.faq-radio { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
+#cat-vand:checked ~ .faq-tabs-wrap [for="cat-vand"],
+#cat-cumperi:checked ~ .faq-tabs-wrap [for="cat-cumperi"],
+#cat-chirie:checked ~ .faq-tabs-wrap [for="cat-chirie"] { opacity: 1; }
+#cat-vand:checked ~ .faq-tabs-wrap [for="cat-vand"]::after,
+#cat-cumperi:checked ~ .faq-tabs-wrap [for="cat-cumperi"]::after,
+#cat-chirie:checked ~ .faq-tabs-wrap [for="cat-chirie"]::after { transform: scaleX(1); }
+#cat-vand:focus-visible ~ .faq-tabs-wrap [for="cat-vand"],
+#cat-cumperi:focus-visible ~ .faq-tabs-wrap [for="cat-cumperi"],
+#cat-chirie:focus-visible ~ .faq-tabs-wrap [for="cat-chirie"] { outline: 2px solid var(--champagne); outline-offset: 4px; }
+
+.faq-panel { display: none; }
+#cat-vand:checked ~ #faq-vand,
+#cat-cumperi:checked ~ #faq-cumperi,
+#cat-chirie:checked ~ #faq-chirie { display: block; animation: fadeIn 400ms ease; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+
+.faq-item { border-bottom: 1px solid var(--line); }
+.faq-question {
+  display: flex; justify-content: space-between; align-items: center;
+  width: 100%; padding: 24px 0;
+  font-family: var(--font-serif); font-size: 20px; font-weight: 500;
+  color: var(--burgundy); text-align: left; gap: 32px;
+  letter-spacing: -0.015em; line-height: 1.3;
+  transition: opacity 200ms ease;
+}
+.faq-question:hover { opacity: 0.65; }
+.faq-question:focus-visible { outline: 2px solid var(--champagne); outline-offset: 3px; }
+.faq-icon { flex-shrink: 0; width: 22px; height: 22px; position: relative; }
+.faq-icon::before, .faq-icon::after {
+  content: ''; position: absolute; background: var(--burgundy);
+  transition: transform 400ms ease, opacity 400ms ease;
+}
+.faq-icon::before { top: 50%; left: 2px; right: 2px; height: 1px; transform: translateY(-50%); }
+.faq-icon::after { left: 50%; top: 2px; bottom: 2px; width: 1px; transform: translateX(-50%); }
+.faq-item[open] .faq-icon::after { transform: translateX(-50%) rotate(90deg); opacity: 0; }
+summary.faq-question { list-style: none; cursor: pointer; }
+summary.faq-question::-webkit-details-marker { display: none; }
+.faq-item[open] .faq-answer { animation: fadeIn 300ms ease; }
+.faq-answer-inner { padding: 0 0 28px; font-size: 16px; line-height: 1.65; max-width: 68ch; }
+.faq-answer-inner p { margin-bottom: 18px; }
+.faq-answer-inner p:last-child { margin-bottom: 0; }
+
+/* ══════════════════════════════════════════
+   SECTION 8 — FINAL CTA
+   ══════════════════════════════════════════ */
+.s8 { padding: 52px 0; background: var(--cream); position: relative; overflow: hidden; }
+.s8::before {
+  content: ''; position: absolute;
+  top: -20%; right: -10%; width: 60%; height: 140%;
+  background: radial-gradient(circle, rgba(83,28,51,0.06), transparent 60%);
+  pointer-events: none;
+}
+.s8-inner { max-width: 820px; position: relative; }
+.s8-tag {
+  font-size: 11px; font-weight: 500; letter-spacing: 0.22em;
+  text-transform: uppercase; opacity: 0.7;
+  padding-top: 12px; border-top: 1px solid var(--burgundy);
+  display: inline-block; padding-right: 40px; margin-bottom: 24px;
+}
+.s8 h2 {
+  font-size: clamp(38px, 5vw, 72px);
+  letter-spacing: -0.035em;
+  line-height: 1;
+  margin-bottom: 24px;
+}
+.s8-text { font-size: 17px; line-height: 1.6; margin-bottom: 32px; max-width: 58ch; }
+
+/* ══════════════════════════════════════════
+   FOOTER
+   ══════════════════════════════════════════ */
+.site-footer { padding: 36px 0 24px; border-top: 1px solid var(--line); }
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 48px;
+  margin-bottom: 24px;
+}
+.footer-brand .nav-wordmark { display: inline-block; margin-bottom: 18px; }
+.nav-wordmark { display: inline-flex; align-items: center; line-height: 0; }
+.brand-logo { display: block; height: 42px; width: auto; }
+.footer-brand .brand-logo { height: 50px; }
+@media (max-width: 640px) { .brand-logo { height: 32px; } .footer-brand .brand-logo { height: 42px; } }
+.footer-tagline { font-size: 14px; opacity: 0.6; max-width: 36ch; line-height: 1.6; }
+.footer-col-title {
+  font-size: 11px; font-weight: 500; letter-spacing: 0.18em;
+  text-transform: uppercase; opacity: 0.6; margin-bottom: 20px;
+}
+.footer-col ul { display: flex; flex-direction: column; gap: 10px; }
+.footer-col a { font-size: 14px; text-decoration: none; opacity: 0.85; transition: opacity 200ms ease; }
+.footer-col a:hover { opacity: 1; }
+.footer-bottom {
+  display: flex; justify-content: space-between; align-items: center;
+  padding-top: 24px; border-top: 1px solid var(--line);
+  font-size: 12px; opacity: 0.5;
+}
+
+/* ══════════════════════════════════════════
+   RESPONSIVE
+   ══════════════════════════════════════════ */
+@media (max-width: 1100px) {
+  .hero-grid { gap: 48px; }
+  .stat-row { grid-template-columns: repeat(2, 1fr); gap: 48px 40px; }
+  .s3-header { grid-template-columns: 1fr; gap: 24px; }
+}
+@media (max-width: 900px) {
+  .container { padding: 0 32px; }
+  .site-nav .container { height: 64px; }
+  .hero { padding: 32px 0 0; }
+  .hero-grid { grid-template-columns: 1fr; gap: 32px; min-height: auto; }
+  .hero-portrait-wrap { min-height: auto; max-width: 400px; margin: 0 auto; width: 100%; }
+  .stat-row { grid-template-columns: 1fr 1fr; gap: 24px; padding: 20px 0 24px; margin-top: 24px; }
+  .s2, .s3, .s4, .s5, .s6, .s7 { padding: 40px 0; }
+  .s8 { padding: 44px 0; }
+  .s2-grid, .s6-grid { grid-template-columns: 1fr; gap: 28px; }
+  .s6-portrait-wrap { position: static; max-width: 480px; }
+  .services-grid { grid-template-columns: 1fr; gap: 0; }
+  .service-col { padding: 24px 0 24px 0!important; border-right: none; border-bottom: 1px solid var(--line); }
+  .service-col:first-child { padding-top: 0!important; }
+  .service-col:last-child { border-bottom: none; padding-bottom: 0!important; }
+  .s5-grid { grid-template-columns: 1fr; gap: 28px; }
+  .s5-left { position: static; }
+  .roadmap-step { grid-template-columns: 1fr; gap: 20px; padding: 40px 0; }
+  .roadmap-num { font-size: 56px; }
+  .footer-grid { grid-template-columns: 1fr; gap: 40px; }
+  .footer-bottom { flex-direction: column; gap: 16px; text-align: center; }
+}
+@media (max-width: 600px) {
+  .container { padding: 0 20px; }
+  .site-nav .container { grid-template-columns: 1fr auto; }
+  .nav-links { display: none; }
+  .nav-wa-wrap { display: none; }
+  .hamburger { display: flex; }
+  .hero h1 { font-size: 48px; }
+  .stat-row { grid-template-columns: 1fr; gap: 20px; }
+  .stat-figure { font-size: 40px; }
+  .s2, .s3, .s4, .s5, .s6, .s7 { padding: 32px 0; }
+  .s8 { padding: 36px 0; }
+  .faq-tabs { gap: 20px; overflow-x: auto; }
+  .faq-question { font-size: 18px; padding: 24px 0; }
+  .carousel-nav { flex-direction: column; gap: 14px; align-items: stretch; }
+  .carousel-nav-left { justify-content: center; }
+  .carousel-btns { justify-content: center; }
+  .s6-credentials { padding: 24px; }
+}
+
+/* ── Mobile polish ── */
+h1, h2, h3, .service-title, .roadmap-title, .faq-question { text-wrap: balance; }
+p, li { text-wrap: pretty; }
+@media (max-width: 900px) {
+  .roadmap-step { gap: 10px; padding: 26px 0; }
+}
+@media (max-width: 600px) {
+  .hero h1 { font-size: clamp(32px, 9.4vw, 42px); line-height: 1.04; }
+  .stat-row { grid-template-columns: 1fr 1fr; gap: 22px 16px; }
+  .stat-figure { font-size: 34px; }
+  .stat-figure .italic { font-size: 28px; }
+  .stat-figure .unit { font-size: 22px; }
+  .stat-text { font-size: 13px; }
+  .stat-label { font-size: 10px; letter-spacing: 0.16em; }
+  .roadmap-num { font-size: 44px; }
+  .faq-tabs {
+    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px;
+    border-bottom: none; overflow: visible;
+    background: var(--cream-2); padding: 5px; border-radius: 14px; margin-bottom: 8px;
+  }
+  .faq-tab {
+    padding: 11px 6px; border-radius: 10px; text-align: center;
+    font-size: 11px; letter-spacing: 0.06em; line-height: 1.3; opacity: 0.75; text-wrap: balance;
+    min-height: 48px; display: flex; align-items: center; justify-content: center;
+    transition: background 200ms ease, color 200ms ease;
+  }
+  .faq-tab::after { display: none; }
+  #cat-vand:checked ~ .faq-tabs-wrap [for="cat-vand"],
+  #cat-cumperi:checked ~ .faq-tabs-wrap [for="cat-cumperi"],
+  #cat-chirie:checked ~ .faq-tabs-wrap [for="cat-chirie"] { background: var(--burgundy); color: var(--cream); opacity: 1; }
+  .faq-question { font-size: 17px; padding: 20px 0; gap: 16px; }
+  .s8 h2 { font-size: clamp(34px, 9.4vw, 44px); }
+}
+</style>
+</head>
+<body>
+
+<!-- ── NAV ── -->
+<header class="site-nav" role="banner">
+  <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Meniu">
+  <div class="container">
+    <a href="#" class="nav-wordmark" aria-label="Gina Cozma — acasă"><img class="brand-logo" src="brand-logo.webp" alt="Gina Cozma — Consultant imobiliar" width="901" height="176"></a>
+    <nav class="nav-links" aria-label="Navigare principală">
+      <a href="#servicii">Servicii</a>
+      <a href="#despre">Despre mine</a>
+      <a href="#intrebari">Întrebări</a>
+    </nav>
+    <div class="nav-wa-wrap">
+      <a href="https://wa.me/40734946186?text=Bun%C4%83%20ziua%2C%20Gina%21%20Am%20v%C4%83zut%20site-ul%20t%C4%83u%20%C8%99i%20a%C8%99%20vrea%20s%C4%83%20discut%C4%83m%20despre%20o%20locuin%C8%9B%C4%83%20%C3%AEn%20Bucure%C8%99ti." class="nav-wa" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+    <label class="hamburger" for="nav-toggle" aria-label="Meniu">
+      <span></span><span></span><span></span>
+    </label>
+  </div>
+  <nav id="mobile-menu" class="mobile-menu" aria-label="Navigare mobilă">
+    <div class="mm-links">
+    <a href="#servicii">Servicii</a>
+    <a href="#despre">Despre mine</a>
+    <a href="#intrebari">Întrebări</a>
+    </div>
+    <a class="mm-wa" href="https://wa.me/40734946186?text=Bun%C4%83%20ziua%2C%20Gina%21%20Am%20v%C4%83zut%20site-ul%20t%C4%83u%20%C8%99i%20a%C8%99%20vrea%20s%C4%83%20discut%C4%83m%20despre%20o%20locuin%C8%9B%C4%83%20%C3%AEn%20Bucure%C8%99ti." target="_blank" rel="noopener">Scrie-mi pe WhatsApp <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10L10 4M5 4h5v5"/></svg></a>
+    <p class="mm-note">Discuția inițială este gratuită.</p>
+  </nav>
+</header>
+
+<!-- ══ HERO ══ -->
+<section class="hero" aria-label="Prezentare">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="reveal">
+        <h1>
+          <span class="block">Locuința e în București.</span>
+          <span class="block">Tu poți lua deciziile</span>
+          <span class="block">
+            <span class="accent">de oriunde<svg viewBox="0 0 400 20" preserveAspectRatio="none" fill="none" stroke="#531c33" stroke-opacity="0.45" stroke-width="3" stroke-linecap="round"><path d="M4 12 C 80 4, 180 18, 260 8 S 380 14, 396 10" /></svg></span>.
+          </span>
+        </h1>
+        <p class="hero-body">Îi ajut pe românii din țară și străinătate, care vor să cumpere, să vândă sau să închirieze proprietăți în București, prin <strong>reprezentare completă și exclusivă a intereselor lor, verificări tehnice și sprijin juridic</strong>, astfel încât să economisească timp, bani și să evite deplasările inutile.</p>
+        <a href="https://wa.me/40734946186?text=Bun%C4%83%20ziua%2C%20Gina%21%20Am%20v%C4%83zut%20site-ul%20t%C4%83u%20%C8%99i%20a%C8%99%20vrea%20s%C4%83%20discut%C4%83m%20despre%20o%20locuin%C8%9B%C4%83%20%C3%AEn%20Bucure%C8%99ti." class="cta" target="_blank" rel="noopener">Spune‑mi ce ai în plan <span class="arr"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><path d="M4 10L10 4M5 4h5v5"/></svg></span></a>
+        <span class="cta-note">Discuția inițială este gratuită. Îmi scrii direct pe WhatsApp.</span>
+      </div>
+
+      <div class="hero-portrait-wrap reveal">
+        <div class="hero-portrait">
+          <span class="hero-arch-line" aria-hidden="true"></span>
+          <span class="hero-arch" aria-hidden="true"></span>
+          <img src="hero-portrait.webp" alt="Gina Cozma — Consultant imobiliar independent în București" width="591" height="1300" loading="eager">
+        </div>
+      </div>
+    </div>
+
+    <!-- Stat row -->
+    <div class="stat-row reveal" aria-label="Date de încredere">
+      <div class="stat-item">
+        <span class="stat-label">Experiență</span>
+        <div class="stat-figure">10<span class="unit">ani</span></div>
+        <p class="stat-text">în piața imobiliară din România</p>
+      </div>
+      <div class="stat-item">
+        <span class="stat-label">Reprezentare</span>
+        <div class="stat-figure">100<span class="unit">%</span></div>
+        <p class="stat-text">exclusivă a intereselor tale</p>
+      </div>
+      <div class="stat-item">
+        <span class="stat-label">Vizionări</span>
+        <div class="stat-figure"><span class="italic">foto</span><span class="unit">&amp; video</span></div>
+        <p class="stat-text">documentate la fiecare proprietate</p>
+      </div>
+      <div class="stat-item">
+        <span class="stat-label">Tranzacții</span>
+        <div class="stat-figure"><span class="italic">la distanță</span></div>
+        <p class="stat-text">coordonate pentru românii din diaspora</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SECȚIUNEA 2 — DIASPORA ══ -->
+<section class="s2" aria-label="Români în străinătate">
+  <div class="container">
+    <div class="s2-grid">
+      <div class="reveal">
+        <h2>Locuiești în străinătate?<br><span class="italic">Îți spun din timp</span> dacă și când e nevoie să vii în România.</h2>
+        <p>Când ai concediul și biletele de potrivit, contează să știi din timp când trebuie să fii în România. Pe tot parcursul colaborării ținem legătura online și la telefon. Te țin la curent cu tot ce am verificat, ce urmează și ce opțiuni ai.</p>
+        <p><strong>La cumpărare sau vânzare</strong>, coordonez pregătirea documentelor și clarific din timp cu notarul ce opțiuni ai. În funcție de tranzacție, <strong>poți veni personal la semnare sau poți împuternici o persoană de încredere să te reprezinte prin procură notarială</strong>.</p>
+        <p><strong>La închiriere</strong>, mă ocup de organizarea vizionărilor cu potențialii chiriași și stabilim din timp detaliile privind predarea cheilor și semnarea contractului când ești în străinătate.</p>
+        <a href="https://wa.me/40734946186?text=Bun%C4%83%20ziua%2C%20Gina%21%20Am%20v%C4%83zut%20site-ul%20t%C4%83u%20%C8%99i%20a%C8%99%20vrea%20s%C4%83%20discut%C4%83m%20despre%20o%20locuin%C8%9B%C4%83%20%C3%AEn%20Bucure%C8%99ti." class="cta" target="_blank" rel="noopener">Spune‑mi ce ai în plan <span class="arr"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><path d="M4 10L10 4M5 4h5v5"/></svg></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SECȚIUNEA 3 — SERVICII ══ -->
+<section class="s3" id="servicii" aria-label="Servicii">
+  <div class="container">
+    <div class="s3-header reveal">
+      <h2>Cu ce te pot ajuta <span class="italic">în București?</span></h2>
+      <p class="s3-sub">Reprezentare exclusivă a intereselor tale. Când lucrăm împreună, îți susțin interesele și negociez în numele tău.</p>
+    </div>
+    <div class="services-grid">
+      <article class="service-col reveal">
+        <div class="service-num">1 / Vânzare</div>
+        <h3 class="service-title">Vreau să vând o locuință</h3>
+        <p class="service-text">Te pregătești să pui locuința la vânzare sau ai publicat deja anunțul? Te reprezint pe tot parcursul vânzării, până la semnare. Compar proprietatea ta cu locuințe similare din zonă și îți explic pe ce se bazează prețul pe care îl recomand. Mă ocup de promovare și vizionări, îți transmit ce spun cumpărătorii și negociez în numele tău.</p>
+        <a href="https://wa.me/40734946186?text=Bun%C4%83%20ziua%2C%20Gina%21%20Am%20v%C4%83zut%20site-ul%20t%C4%83u%20%C8%99i%20a%C8%99%20vrea%20s%C4%83%20v%C3%A2nd%20o%20locuin%C8%9B%C4%83%20%C3%AEn%20Bucure%C8%99ti." class="service-link" target="_blank" rel="noopener">Spune‑mi ce ai în plan <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10L10 4M5 4h5v5"/></svg></a>
+      </article>
+      <article class="service-col reveal">
+        <div class="service-num">2 / Cumpărare</div>
+        <h3 class="service-title">Vreau să cumpăr o locuință</h3>
+        <p class="service-text">Ai doar câteva zile în București și anunțurile îți lasă multe întrebări. Filtrez locuințele după bugetul și criteriile tale. Îți trimit fotografii, video și observații din vizionări, ca să știi ce merită văzut și ce mai trebuie verificat înainte de ofertă.</p>
+        <a href="https://wa.me/40734946186?text=Bun%C4%83%20ziua%2C%20Gina%21%20Am%20v%C4%83zut%20site-ul%20t%C4%83u%20%C8%99i%20a%C8%99%20vrea%20s%C4%83%20cump%C4%83r%20o%20locuin%C8%9B%C4%83%20%C3%AEn%20Bucure%C8%99ti." class="service-link" target="_blank" rel="noopener">Spune‑mi ce ai în plan <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10L10 4M5 4h5v5"/></svg></a>
+      </article>
+      <article class="service-col reveal">
+        <div class="service-num">3 / Închiriere</div>
+        <h3 class="service-title">Vreau să dau o locuință în chirie</h3>
+        <p class="service-text">Mă ocup personal de vizionări, clarific dinainte durata, data mutării și garanția. Tu alegi chiriașul, iar eu coordonez contractul, inventarul și predarea cheilor. După predarea cheilor, poți alege să <strong>mă ocup eu de verificarea periodică a locuinței închiriate</strong>, ca să stai liniștit chiar și când ești departe.</p>
+        <a href="https://wa.me/40734946186?text=Bun%C4%83%20ziua%2C%20Gina%21%20Am%20v%C4%83zut%20site-ul%20t%C4%83u%20%C8%99i%20a%C8%99%20vrea%20s%C4%83%20dau%20o%20locuin%C8%9B%C4%83%20%C3%AEn%20chirie%20%C3%AEn%20Bucure%C8%99ti." class="service-link" target="_blank" rel="noopener">Spune‑mi ce ai în plan <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10L10 4M5 4h5v5"/></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SECȚIUNEA 4 — TESTIMONIALE ══ -->
+<section class="s4" aria-label="Testimoniale">
+  <div class="container">
+    <div class="s4-header reveal">
+      <h2>Ce spun clienții <span class="italic">care au lucrat cu mine</span></h2>
+    </div>
+    <div class="carousel-wrap reveal">
+      <div class="carousel-track" id="testimonial-track" role="region" aria-label="Testimoniale" tabindex="0">
+
+        <article class="testimonial-card">
+          <div class="tc-top">
+            <span class="tc-badge">Vândut peste preț</span>
+            
+          </div>
+          <div class="tc-body">
+            <p class="tc-property">Apartament cu 2 camere în Sectorul 4</p>
+            <p class="tc-text">Doamne ajuta!<br>Ești un diamant ca om și în tot ceea ce ce faci!<br>Felicitări!!!</p>
+            <p class="tc-name">D.M. · Vânzătoare · Mesaj WhatsApp</p>
+            <p class="tc-note"><strong>Nota Ginei</strong>Am pus în valoare avantajele apartamentului din Sectorul 4 (zona Argeșelu), am preluat promovarea și discuțiile cu cei interesați. Prețul final negociat a fost cu 7% peste suma pe care proprietara se aștepta să o obțină.</p>
+          </div>
+        </article>
+
+        <article class="testimonial-card">
+          <div class="tc-top">
+            <span class="tc-badge">Închiriat într‑o zi</span>
+          </div>
+          <div class="tc-body">
+            <p class="tc-property">Apartament cu 2 camere în Chiajna</p>
+            <p class="tc-text">Vă mulțumim pentru profesionalismul și amabilitatea dumneavoastră, lucru pe care l‑am apreciat cel mai mult.</p>
+            <p class="tc-name">V.J. · Chiriaș · Mesaj WhatsApp</p>
+            <p class="tc-note"><strong>Nota Ginei</strong>Proprietara urma să plece în Spania. Am reprezentat‑o la prima închiriere a apartamentului, am discutat cu cei interesați înainte de vizionări și am coordonat semnarea contractului și predarea cheilor după două vizionări.</p>
+          </div>
+        </article>
+
+        <article class="testimonial-card">
+          <div class="tc-top">
+            <span class="tc-badge">Pregătirea vânzării</span>
+            
+          </div>
+          <div class="tc-body">
+            <p class="tc-property">Casă în Costinești</p>
+            <p class="tc-text">Gina și eu îți mulțumim din tot sufletul pentru că cu ajutorul tău am reușit. Dacă nu erai tu nu stiu dacă aș fi reușit. Mulțumesc și că ai avut răbdare cu noi.</p>
+            <p class="tc-name">M.C. · Vânzătoare · Mesaj WhatsApp</p>
+            <p class="tc-note"><strong>Nota Ginei</strong>Proprietara așteptase 7 ani să primească ajutor la vânzare. Am analizat particularitățile casei și am clarificat cu ea pașii de urmat, ca să poată începe pregătirea vânzării.</p>
+          </div>
+        </article>
+
+        <article class="testimonial-card">
+          <div class="tc-top">
+            <span class="tc-badge">Închiriat</span>
+          </div>
+          <div class="tc-body">
+            <p class="tc-property">Alegerea unei locuințe de închiriat</p>
+            <p class="tc-text">Ești un om minunat și mi‑a plăcut din suflet să colaborez cu tine pentru alegerea locuinței. Te‑aș alege de fiecare dată! Mi‑a plăcut foarte mult că m‑ai ascultat, ai avut răbdare și ai înțeles exact ceea ce îmi doresc.<br>Recomand din suflet!<br>Îți mulțumesc din suflet pentru tot sprijinul și implicarea ta!</p>
+            <p class="tc-name">Ionela Ulmamei · Chiriașă · Recenzie Facebook</p>
+            <p class="tc-note"><strong>Nota Ginei</strong>Am reprezentat‑o exclusiv pe Ionela în căutarea unei locuințe de închiriat. Am pornit de la ce conta pentru ea și i‑am lăsat timp să aleagă.</p>
+          </div>
+        </article>
+
+        <article class="testimonial-card">
+          <div class="tc-top">
+            <span class="tc-badge">Închiriat</span>
+            
+          </div>
+          <div class="tc-body">
+            <p class="tc-property">Închirierea unui spațiu comercial</p>
+            <p class="tc-text">Am avut o experiență excelentă colaborând cu Gina Cozma. A dat dovadă de profesionalism, seriozitate și foarte multă implicare pe tot parcursul procesului. Comunicarea a fost mereu promptă și clară, iar toate informațiile oferite au fost corecte și transparente. Am apreciat în mod deosebit răbdarea, atenția la detalii și faptul că a înțeles foarte bine nevoile mele și a căutat soluția potrivită. S‑a ocupat cu seriozitate de fiecare etapă și mi‑a oferit siguranța că sunt pe mâini bune.</p>
+            <p class="tc-name">Ana B. · Proprietară · Recenzie Facebook</p>
+            <p class="tc-note"><strong>Nota Ginei</strong>Am reprezentat‑o exclusiv pe Ana, în calitate de proprietară, la închirierea spațiului comercial. I‑am explicat opțiunile și am ținut legătura cu ea pe parcurs.</p>
+          </div>
+        </article>
+
+        <article class="testimonial-card">
+          <div class="tc-top">
+            <span class="tc-badge">Vândut în 3 săptămâni</span>
+            
+          </div>
+          <div class="tc-body">
+            <p class="tc-property">Apartament cu 3 camere în Militari</p>
+            <p class="tc-text">O recomand cu mare drag pe Gina Cozma! A fost extrem de profesionistă, proactivă și foarte prietenoasă pe tot parcursul colaborării. Ne‑a oferit consultanță excelentă în stabilirea prețului apartamentului, bazată pe piață și locație, a realizat fotografii foarte reușite și un tur virtual și s‑a ocupat de promovarea proprietății pe toate platformele importante, inclusiv Facebook și Instagram. Implicarea, seriozitatea și atenția la detalii au făcut ca întregul proces să fie mult mai ușor și plăcut. Mulțumim pentru tot sprijinul!</p>
+            <p class="tc-name">Andreea Călin · Proprietară · Recenzie Google</p>
+            <p class="tc-note"><strong>Nota Ginei</strong>Proprietarii încercaseră să vândă singuri aproximativ 3 luni. Am stabilit împreună prețul de listare și am preluat promovarea, vizionările și negocierile. Vânzarea s‑a încheiat în 3 săptămâni de la începerea colaborării.</p>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="carousel-nav">
+        <div class="carousel-nav-left">
+          <span class="carousel-count"><span id="curr-slide">1</span> <span style="opacity:0.4">/ <span id="total-slides">6</span></span></span>
+        </div>
+        <div class="carousel-btns">
+          <button class="carousel-btn" id="carousel-prev" aria-label="Testimonialul anterior"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M10 3L5 8l5 5"/></svg></button>
+          <button class="carousel-btn" id="carousel-next" aria-label="Testimonialul următor"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 3l5 5-5 5"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SECȚIUNEA 5 — ROADMAP ══ -->
+<section class="s5" aria-label="Pașii colaborării">
+  <div class="container">
+    <div class="s5-grid">
+      <div class="s5-left reveal">
+        <h2><span class="italic">Un singur om de contact,</span> de la prima discuție până la semnare.</h2>
+      </div>
+      <div class="s5-right">
+        <div class="roadmap">
+          <div class="roadmap-step reveal">
+            <div class="roadmap-left">
+              <div class="roadmap-num">1</div>
+            </div>
+            <div>
+              <h3 class="roadmap-title">Stabilim ce vrei să obții</h3>
+              <p class="roadmap-text">Îmi spui ce cauți sau ce planuri ai pentru proprietatea ta. Stabilim de la început ce preiau eu, cum ținem legătura și care este costul colaborării.</p>
+            </div>
+          </div>
+          <div class="roadmap-step reveal">
+            <div class="roadmap-left">
+              <div class="roadmap-num">2</div>
+            </div>
+            <div>
+              <h3 class="roadmap-title">Analizez piața, mă ocup de vizionări și te țin la curent</h3>
+              <p class="roadmap-text">Dacă vrei să cumperi, selectez locuințele potrivite și îți trimit fotografii, video și observații din vizionări. Dacă vinzi sau dai în chirie, îți recomand un preț sau o chirie pe baza proprietăților similare, mă ocup de promovare și vizionări și îți transmit ce spun cei interesați.</p>
+            </div>
+          </div>
+          <div class="roadmap-step reveal">
+            <div class="roadmap-left">
+              <div class="roadmap-num">3</div>
+            </div>
+            <div>
+              <h3 class="roadmap-title">Comparăm opțiunile și negociem condițiile</h3>
+              <p class="roadmap-text">Îți explic diferențele de preț, termene și condiții. Tu decizi ce ofertă faci sau accepți, iar eu negociez în numele tău, pe baza celor stabilite împreună.</p>
+            </div>
+          </div>
+          <div class="roadmap-step reveal">
+            <div class="roadmap-left">
+              <div class="roadmap-num">4</div>
+            </div>
+            <div>
+              <h3 class="roadmap-title">Pregătim semnarea și predarea cheilor</h3>
+              <p class="roadmap-text">Coordonez pregătirea documentelor și semnarea, inclusiv programarea la notar când este cazul. Știi din timp ce mai trebuie pregătit, dacă e nevoie să fii prezent și cum organizăm predarea sau preluarea locuinței.</p>
+            </div>
+          </div>
+        </div>
+        <div class="s5-cta reveal">
+          <a href="https://wa.me/40734946186?text=Bun%C4%83%20ziua%2C%20Gina%21%20Am%20v%C4%83zut%20site-ul%20t%C4%83u%20%C8%99i%20a%C8%99%20vrea%20s%C4%83%20discut%C4%83m%20despre%20o%20locuin%C8%9B%C4%83%20%C3%AEn%20Bucure%C8%99ti." class="cta" target="_blank" rel="noopener">Spune‑mi ce ai în plan <span class="arr"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><path d="M4 10L10 4M5 4h5v5"/></svg></span></a>
+          <span class="cta-note">Discuția inițială este gratuită. Îmi scrii direct pe WhatsApp.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SECȚIUNEA 6 — DESPRE GINA ══ -->
+<section class="s6" id="despre" aria-label="Despre Gina Cozma">
+  <div class="container">
+    <div class="s6-grid">
+      <div class="s6-portrait-wrap reveal">
+        <div class="s6-portrait">
+          <img src="about-portrait.jpg" alt="Gina Cozma la birou" loading="lazy">
+        </div>
+      </div>
+      <div class="reveal">
+        <h2>Știu cum e să te ocupi de o proprietate din România <span class="italic">când locuiești în altă țară</span></h2>
+        <p class="s6-text">Sunt Gina Cozma, consultant imobiliar independent în București. Am locuit 15 ani în Marea Britanie și am trecut și eu prin experiența tranzacțiilor imobiliare de la distanță. Știu cât de prețios este timpul petrecut în România și cât contează ca lucrurile să fie bine organizate înainte să ajungi în țară.</p>
+        <p class="s6-text">În ultimii 10 ani ai perioadei în care am locuit în Marea Britanie, am cumpărat, am vândut, am investit și am dezvoltat proprietăți în România. Din fiecare rol am învățat ce întrebări merită puse la vizionare, cum îți dai seama dacă un preț e bine argumentat și ce informații îți trebuie înainte să negociezi.</p>
+        <p class="s6-text">Am fost și polițistă. De acolo vine obișnuința de a urmări detaliile și de a cere lămuriri când ceva rămâne neclar. Îți spun ce am verificat, îți explic cu răbdare opțiunile și îți spun deschis când cred că o proprietate sau o ofertă merită reconsiderată.</p>
+        <div class="s6-credentials">
+          <p class="s6-credentials-title">Formare profesională</p>
+          <ul>
+            <li>Master în Administrarea Afacerilor, absolvit la Londra în 2022</li>
+            <li>Curs de broker și agent imobiliar la ABI și formare la Academia RE/MAX</li>
+            <li>Șase luni ca agent la RE/MAX România</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SECȚIUNEA 7 — FAQ ══ -->
+<section class="s7" id="intrebari" aria-label="Întrebări frecvente">
+  <div class="container">
+    <div class="s7-header reveal">
+      <h2>Întrebări <span class="italic">frecvente</span></h2>
+      <p class="s7-intro">Locuiești în străinătate și vrei să vinzi, să cumperi sau să închiriezi un apartament în București? Îți explic ce putem pregăti de la distanță și când merită să îți planifici o vizită.</p>
+    </div>
+
+    <input type="radio" name="faq-cat" id="cat-vand" class="faq-radio" checked>
+    <input type="radio" name="faq-cat" id="cat-cumperi" class="faq-radio">
+    <input type="radio" name="faq-cat" id="cat-chirie" class="faq-radio">
+    <div class="reveal faq-tabs-wrap">
+      <div class="faq-tabs" role="group" aria-label="Categorii întrebări">
+        <label class="faq-tab" for="cat-vand">Dacă vrei să vinzi</label>
+        <label class="faq-tab" for="cat-cumperi">Dacă vrei să cumperi</label>
+        <label class="faq-tab" for="cat-chirie">Dacă vrei să dai în chirie</label>
+      </div>
+    </div>
+
+    <div class="faq-panel" id="faq-vand">
+      <details class="faq-item"><summary class="faq-question"><span>Trebuie să vin în România ca să pun apartamentul la vânzare? Dar pentru semnarea contractului?</span><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer"><div class="faq-answer-inner"><p>Putem începe de la distanță. Vorbim despre apartament, stabilim împreună prețul de listare și vedem cum pot avea acces la proprietate. Eu mă ocup aici, în București, de fotografii, promovare și vizionări și te țin la curent cu feedbackul și ofertele.</p><p>Dacă vrei să semnezi personal, putem pregăti din timp documentele și programa semnarea pentru o singură vizită în România. Dacă îți e mai ușor să rămâi acolo unde locuiești, poți împuternici o persoană de încredere să semneze în numele tău, printr‑o procură notarială pregătită după indicațiile notarului care se ocupă de vânzare.</p></div></div></details>
+      <details class="faq-item"><summary class="faq-question"><span>Ce acte trebuie să pregătesc? Ce fac dacă apartamentul e moștenit sau suntem mai mulți proprietari?</span><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer"><div class="faq-answer-inner"><p>Începem cu actul de proprietate, documentația cadastrală și datele din cartea funciară. Dacă apartamentul e moștenit sau are mai mulți proprietari, clarificăm cu notarul situația succesiunii, cine trebuie să semneze și ce documente mai sunt necesare.</p></div></div></details>
+      <details class="faq-item"><summary class="faq-question"><span>Pot semna prin procură? Când ar fi util să vin personal?</span><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer"><div class="faq-answer-inner"><p>Da, poți împuternici pe cineva prin procură autentică, în forma confirmată de notar pentru tranzacția ta. Dacă preferi să semnezi personal sau vrei să fii prezent la predarea apartamentului, stabilim din timp ce putem programa în zilele în care ești în București.</p></div></div></details>
+      <details class="faq-item"><summary class="faq-question"><span>Cât durează, realist, vânzarea și cum știu ce se întâmplă între timp?</span><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer"><div class="faq-answer-inner"><p>Îți dau o estimare după ce văd apartamentul, analizez proprietățile comparabile și discutăm situația actelor. Pe parcurs, îți spun câte vizionări am avut, ce feedback am primit și ce oferte au venit, ca să putem decide împreună dacă ajustăm prețul sau promovarea.</p></div></div></details>
+    </div>
+
+    <div class="faq-panel" id="faq-cumperi">
+      <details class="faq-item"><summary class="faq-question"><span>Vin în țară doar trei zile. Poți să‑mi organizezi vizionările dinainte?</span><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer"><div class="faq-answer-inner"><p>Sigur. Spune‑mi când ajungi în București și ce contează cel mai mult pentru tine la viitoarea locuință. Înainte să vii, caut apartamente potrivite, verific detaliile care pot face diferența pentru tine și îți trimit o selecție. Alegem împreună ce vrei să vezi, iar eu confirm vizionările. Așa, când ajungi, știi deja ce vezi, unde și la ce oră.</p></div></div></details>
+      <details class="faq-item"><summary class="faq-question"><span>Poți să vezi tu apartamentul înaintea mea și să‑mi spui cum arată în realitate?</span><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer"><div class="faq-answer-inner"><p>Da, sigur. Pot să caut apartamente după criteriile tale, să le selectez pe cele care merită văzute și să merg la vizionare în locul tău. Îți trimit poze și filmări, iar dacă vrei, te sun video chiar de acolo. Îmi poți spune ce vrei să vezi mai de aproape și îmi poți pune întrebări pe loc, aproape ca și cum ai fi aici cu mine.</p><p>Dacă apartamentul îți place, te ajut să înțelegi în ce stare e, dacă prețul se justifică și ce trebuie verificat în acte. Iar dacă vrei să faci o ofertă, negociez în numele tău, având în vedere bugetul și ce contează pentru tine.</p></div></div></details>
+      <details class="faq-item"><summary class="faq-question"><span>Cum știu dacă merită prețul sau dacă am loc de negociere?</span><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer"><div class="faq-answer-inner"><p>Mă uit la apartamente similare din zonă și îți spun cum se compară cel care îți place. Vedem împreună ce justifică prețul și cât ai mai avea de investit după cumpărare. Dacă văd loc de negociere, îți explic pe ce argumente m‑aș baza. Tu alegi suma cu care te simți confortabil, iar eu negociez în numele tău.</p></div></div></details>
+      <details class="faq-item"><summary class="faq-question"><span>Pot cumpăra cu credit dacă veniturile mele sunt din străinătate?</span><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer"><div class="faq-answer-inner"><p>Da, poți cumpăra un apartament în București cu un credit ipotecar de la o bancă din România, chiar dacă lucrezi în străinătate. Există inclusiv credite dedicate românilor din diaspora. Condițiile diferă de la o bancă la alta și depind de țara în care lucrezi, de tipul venitului și de avansul disponibil.</p><p>Îți recomand un broker de credite calificat, cu care sa discuti înainte să îți programezi vizionările. Așa afli ce sumă ai putea împrumuta și cât ai avea nevoie pentru avans, iar eu te ajut să cauți apartamente în bugetul cu care te simți confortabil.</p></div></div></details>
+    </div>
+
+    <div class="faq-panel" id="faq-chirie">
+      <details class="faq-item"><summary class="faq-question"><span>Cine se ocupă de vizionări, contract și predarea cheilor dacă eu nu sunt în țară?</span><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer"><div class="faq-answer-inner"><p>Mă ocup eu de vizionări și îți spun cu cine am discutat și ce am aflat, ca să poți alege chiriașul chiar dacă ești departe. După ce te hotărăști, stabilim cum semnăm contractul, eu predau cheile și notez împreună cu chiriașul în ce stare preia locuința, iar tu primesti chiria si garanția in cont.</p></div></div></details>
+      <details class="faq-item"><summary class="faq-question"><span>Cum aflu dacă facturile sunt plătite și dacă apartamentul este întreținut?</span><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer"><div class="faq-answer-inner"><p>Dacă vrei să știi cum merg lucrurile și după predarea cheilor, poți alege serviciul de verificare a locuinței. Pe durata închirierii, stabilesc trei vizite cu chiriașul. La fiecare vizită, mă uit la starea apartamentului și a bunurilor lăsate acolo, cer dovezile de plată pentru facturile pe care am convenit să le urmărim și îți trimit un scurt raport.</p></div></div></details>
+      <details class="faq-item"><summary class="faq-question"><span>Dacă apare o problemă după ce plec, cine poate verifica situația la fața locului?</span><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer"><div class="faq-answer-inner"><p>Scrie‑mi și spune‑mi ce s‑a întâmplat. În funcție de situație, vedem dacă pot trece eu pe la apartament sau dacă e nevoie de un specialist. Te ajut să afli ce se întâmplă și să găsești pe cineva în București care te poate ajuta.</p></div></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SECȚIUNEA 8 — FINAL CTA ══ -->
+<section class="s8" aria-label="Contact">
+  <div class="container">
+    <div class="s8-inner reveal">
+      <h2>Care e următorul pas pentru <span class="italic">locuința ta din București?</span></h2>
+      <p class="s8-text">În discuția gratuită pornim de la situația ta. Vorbim despre preț, despre ce merită verificat și despre ce poți pregăti de la distanță. Îți spun ce pot prelua în București și cum am putea lucra împreună.</p>
+      <a href="https://wa.me/40734946186?text=Bun%C4%83%20ziua%2C%20Gina%21%20Am%20v%C4%83zut%20site-ul%20t%C4%83u%20%C8%99i%20a%C8%99%20vrea%20s%C4%83%20discut%C4%83m%20despre%20o%20locuin%C8%9B%C4%83%20%C3%AEn%20Bucure%C8%99ti." class="cta" target="_blank" rel="noopener">Spune‑mi ce ai în plan <span class="arr"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><path d="M4 10L10 4M5 4h5v5"/></svg></span></a>
+      <span class="cta-note">Discuția inițială este gratuită. Îmi scrii direct pe WhatsApp.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer class="site-footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="nav-wordmark" aria-label="Gina Cozma — acasă"><img class="brand-logo" loading="lazy" src="brand-logo.webp" alt="Gina Cozma — Consultant imobiliar" width="901" height="176"></a>
+        <p class="footer-tagline">Consultant imobiliar independent în București. Reprezint românii din țară și străinătate în vânzare, cumpărare și închiriere.</p>
+      </div>
+      <div class="footer-col">
+        <p class="footer-col-title">Navigare</p>
+        <ul>
+          <li><a href="#servicii">Servicii</a></li>
+          <li><a href="#despre">Despre mine</a></li>
+          <li><a href="#intrebari">Întrebări</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <p class="footer-col-title">Contact</p>
+        <ul>
+          <li><a href="https://wa.me/40734946186?text=Bun%C4%83%20ziua%2C%20Gina%21%20Am%20v%C4%83zut%20site-ul%20t%C4%83u%20%C8%99i%20a%C8%99%20vrea%20s%C4%83%20discut%C4%83m%20despre%20o%20locuin%C8%9B%C4%83%20%C3%AEn%20Bucure%C8%99ti." target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="mailto:email@placeholder.com">Email</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Gina Cozma. Toate drepturile rezervate.</span>
+      <span>București, România</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function() {
+  // Meniu mobil: se închide după alegerea unei secțiuni
+  var navToggle = document.getElementById('nav-toggle');
+  document.querySelectorAll('#mobile-menu a').forEach(function(link) {
+    link.addEventListener('click', function() { navToggle.checked = false; });
+  });
+
+  // Carousel
+  var track = document.getElementById('testimonial-track');
+  var cards = track.querySelectorAll('.testimonial-card');
+  var prevBtn = document.getElementById('carousel-prev');
+  var nextBtn = document.getElementById('carousel-next');
+  var currEl = document.getElementById('curr-slide');
+  var totalEl = document.getElementById('total-slides');
+  totalEl.textContent = String(cards.length);
+  function step() { return cards.length > 1 ? cards[1].offsetLeft - cards[0].offsetLeft : track.clientWidth; }
+  function maxScroll() { return track.scrollWidth - track.clientWidth; }
+  function updateCount() {
+    var idx = Math.round(track.scrollLeft / step());
+    if (track.scrollLeft >= maxScroll() - 4) idx = cards.length - 1;
+    currEl.textContent = String(Math.min(idx + 1, cards.length));
+    prevBtn.disabled = track.scrollLeft <= 4;
+    nextBtn.disabled = track.scrollLeft >= maxScroll() - 4;
+  }
+  function fitHeight() {
+    var L = track.scrollLeft, R = L + track.clientWidth, m = 0;
+    cards.forEach(function(c) {
+      if (c.offsetLeft < R - 20 && c.offsetLeft + c.offsetWidth > L + 20) m = Math.max(m, c.offsetHeight);
+    });
+    if (m) track.style.height = (m + 4) + 'px';
+  }
+  var fitTimer;
+  track.addEventListener('scroll', function() { clearTimeout(fitTimer); fitTimer = setTimeout(fitHeight, 120); }, {passive:true});
+  window.addEventListener('resize', fitHeight);
+  window.addEventListener('load', fitHeight);
+  track.addEventListener('scroll', updateCount, {passive:true});
+  window.addEventListener('resize', updateCount);
+  prevBtn.addEventListener('click', function() {
+    var idx = Math.round(track.scrollLeft / step());
+    track.scrollTo({ left: Math.max(0, (idx - 1) * step()), behavior: 'smooth' });
+  });
+  nextBtn.addEventListener('click', function() {
+    var idx = Math.round(track.scrollLeft / step());
+    track.scrollTo({ left: Math.min(maxScroll(), (idx + 1) * step()), behavior: 'smooth' });
+  });
+  updateCount(); fitHeight();
+
+  // Link-uri interne: derulare lină către secțiune (merge și în medii care blochează navigarea cu #)
+  document.querySelectorAll('a[href^="#"]').forEach(function(link) {
+    link.addEventListener('click', function(e) {
+      var id = link.getAttribute('href').slice(1);
+      var target = id ? document.getElementById(id) : null;
+      e.preventDefault();
+      var nav = document.querySelector('.site-nav');
+      var offset = nav ? nav.offsetHeight : 0;
+      var top = target ? target.getBoundingClientRect().top + window.pageYOffset - offset : 0;
+      window.scrollTo({ top: top, behavior: 'smooth' });
+      var t = document.getElementById('nav-toggle'); if (t) t.checked = false;
+    });
+  });
+
+  // Drag to scroll
+  var isDown=false, startX, scrollLeft;
+  track.addEventListener('mousedown', function(e){isDown=true;startX=e.pageX-track.offsetLeft;scrollLeft=track.scrollLeft;});
+  track.addEventListener('mouseleave', function(){isDown=false;});
+  track.addEventListener('mouseup', function(){isDown=false;});
+  track.addEventListener('mousemove', function(e){if(!isDown)return;e.preventDefault();var x=e.pageX-track.offsetLeft;track.scrollLeft=scrollLeft-(x-startX)*1.5;});
+
+  // Reveal
+  var reveals = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    var observer = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target);}
+      });
+    }, {threshold:0.1, rootMargin:'0px 0px -60px 0px'});
+    reveals.forEach(function(el){observer.observe(el);});
+  } else { reveals.forEach(function(el){el.classList.add('visible');}); }
+})();
+</script>
+
+</body>
+</html>
