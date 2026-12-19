@@ -440,7 +440,7 @@ body:has(.nav-toggle:checked) { overflow: hidden; }
 .carousel-track::-webkit-scrollbar { display: none; }
 
 .testimonial-card {
-  flex: 0 0 min(380px, 85vw);
+  flex: 0 0 min(360px, 85vw);
   scroll-snap-align: start;
   background: var(--cream-3);
   border: 1px solid var(--line);
@@ -449,54 +449,80 @@ body:has(.nav-toggle:checked) { overflow: hidden; }
   flex-direction: column;
   overflow: hidden;
 }
+.tc-photo-wrap {
+  position: relative;
+}
+.tc-photo {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+.tc-photo-wrap .tc-badge {
+  position: absolute;
+  bottom: 12px;
+  left: 16px;
+}
 .tc-top {
-  padding: 24px 24px 0;
+  padding: 16px 20px 0;
 }
 .tc-badge {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  font-size: 12px; font-weight: 600; letter-spacing: 0.02em;
-  padding: 10px 16px;
+  gap: 7px;
+  font-size: 11px; font-weight: 600; letter-spacing: 0.02em;
+  padding: 8px 14px;
   background: var(--burgundy); color: var(--cream);
   border-radius: 999px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
 }
 .tc-badge::before {
-  content: '';
-  width: 6px; height: 6px;
-  border-radius: 50%;
-  background: var(--cream);
+  content: '✓';
+  font-size: 10px;
 }
-.tc-body { padding: 18px 24px 24px; display: flex; flex-direction: column; flex: 1; }
+.tc-body { padding: 14px 20px 20px; display: flex; flex-direction: column; flex: 1; }
 .tc-property {
   font-family: var(--font-serif);
-  font-size: 17px;
-  margin-bottom: 14px;
+  font-size: 16px;
+  margin-bottom: 10px;
   letter-spacing: -0.01em;
   font-weight: 500;
   color: var(--burgundy);
 }
 .tc-text {
-  font-size: 14px; line-height: 1.6; margin-bottom: 18px;
+  font-size: 14px; line-height: 1.55; margin-bottom: 14px;
   flex: 1;
   font-style: italic;
-  opacity: 0.88;
+  opacity: 0.85;
+  position: relative;
+  padding-left: 18px;
+}
+.tc-text::before {
+  content: '„';
+  position: absolute;
+  left: 0; top: -2px;
+  font-family: var(--font-serif);
+  font-size: 28px;
+  line-height: 1;
+  color: var(--champagne);
+  font-style: normal;
 }
 .tc-name {
-  font-size: 11px; font-weight: 600; letter-spacing: 0.1em;
-  text-transform: uppercase; opacity: 0.55;
-  padding-bottom: 16px; border-bottom: 1px solid var(--line);
-  margin-bottom: 14px;
+  font-size: 11px; font-weight: 600; letter-spacing: 0.08em;
+  text-transform: uppercase; opacity: 0.5;
+  padding-bottom: 12px; border-bottom: 1px solid var(--line);
+  margin-bottom: 10px;
 }
 .tc-note {
-  font-size: 13px; line-height: 1.55;
-  background: rgba(83,28,51,0.07);
-  border: 1px solid rgba(83,28,51,0.16);
-  padding: 14px 16px;
-  border-radius: 12px;
-  margin: 0 -4px -4px;
+  font-size: 12px; line-height: 1.5;
+  background: rgba(83,28,51,0.05);
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: none;
+  margin: 0;
+  opacity: 0.8;
 }
-.tc-note strong { font-weight: 700; color: var(--burgundy); opacity: 1; letter-spacing: 0.08em; text-transform: uppercase; font-size: 10px; display: block; margin-bottom: 4px; }
+.tc-note strong { font-weight: 700; color: var(--burgundy); opacity: 1; letter-spacing: 0.08em; text-transform: uppercase; font-size: 9px; display: block; margin-bottom: 3px; }
 
 .tc-pair .tc-body { padding-top: 24px; gap: 22px; }
 .tc-entry { display: flex; flex-direction: column; }
@@ -1001,78 +1027,54 @@ p, li { text-wrap: pretty; }
       <div class="carousel-track" id="testimonial-track" role="region" aria-label="Testimoniale" tabindex="0">
 
         <article class="testimonial-card">
-          <div class="tc-top">
-            <span class="tc-badge">Vândut peste preț</span>
-            
+          <div class="tc-photo-wrap">
+            <img class="tc-photo" src="prop-militari.jpg" alt="Apartament cu 3 camere în Militari" loading="lazy">
+            <span class="tc-badge">Vândut în 3 săptămâni</span>
+          </div>
+          <div class="tc-body">
+            <p class="tc-property">Apartament cu 3 camere în Militari</p>
+            <p class="tc-text">O recomand cu mare drag pe Gina Cozma! A fost extrem de profesionistă, proactivă și foarte prietenoasă pe tot parcursul colaborării. Ne‑a oferit consultanță excelentă în stabilirea prețului apartamentului, bazată pe piață și locație, a realizat fotografii foarte reușite și un tur virtual și s‑a ocupat de promovarea proprietății pe toate platformele importante, inclusiv Facebook și Instagram.</p>
+            <p class="tc-name">Andreea Călin · Proprietară · Recenzie Google · 5 stele</p>
+            <p class="tc-note"><strong>Nota Ginei</strong>Proprietarii încercaseră să vândă singuri aproximativ 3 luni. Am preluat promovarea, vizionările și negocierile. Vânzarea s‑a încheiat în 3 săptămâni.</p>
+          </div>
+        </article>
+
+        <article class="testimonial-card">
+          <div class="tc-photo-wrap">
+            <img class="tc-photo" src="prop-berceni.jpg" alt="Apartament cu 2 camere în Sectorul 4" loading="lazy">
+            <span class="tc-badge">Vândut cu 7% peste prețul așteptat</span>
           </div>
           <div class="tc-body">
             <p class="tc-property">Apartament cu 2 camere în Sectorul 4</p>
-            <p class="tc-text">Doamne ajuta!<br>Ești un diamant ca om și în tot ceea ce ce faci!<br>Felicitări!!!</p>
+            <p class="tc-text">Doamne ajuta! Ești un diamant ca om și în tot ceea ce ce faci! Felicitări!!!</p>
             <p class="tc-name">D.M. · Vânzătoare · Mesaj WhatsApp</p>
-            <p class="tc-note"><strong>Nota Ginei</strong>Am pus în valoare avantajele apartamentului din Sectorul 4 (zona Argeșelu), am preluat promovarea și discuțiile cu cei interesați. Prețul final negociat a fost cu 7% peste suma pe care proprietara se aștepta să o obțină.</p>
+            <p class="tc-note"><strong>Nota Ginei</strong>Am pus în valoare avantajele apartamentului din Sectorul 4, am preluat promovarea și discuțiile cu cei interesați. Prețul final negociat a fost cu 7% peste așteptări.</p>
           </div>
         </article>
 
         <article class="testimonial-card">
-          <div class="tc-top">
-            <span class="tc-badge">Închiriat într‑o zi</span>
-          </div>
-          <div class="tc-body">
-            <p class="tc-property">Apartament cu 2 camere în Chiajna</p>
-            <p class="tc-text">Vă mulțumim pentru profesionalismul și amabilitatea dumneavoastră, lucru pe care l‑am apreciat cel mai mult.</p>
-            <p class="tc-name">V.J. · Chiriaș · Mesaj WhatsApp</p>
-            <p class="tc-note"><strong>Nota Ginei</strong>Proprietara urma să plece în Spania. Am reprezentat‑o la prima închiriere a apartamentului, am discutat cu cei interesați înainte de vizionări și am coordonat semnarea contractului și predarea cheilor după două vizionări.</p>
-          </div>
-        </article>
-
-        <article class="testimonial-card">
-          <div class="tc-top">
-            <span class="tc-badge">Pregătirea vânzării</span>
-            
-          </div>
-          <div class="tc-body">
-            <p class="tc-property">Casă în Costinești</p>
-            <p class="tc-text">Gina și eu îți mulțumim din tot sufletul pentru că cu ajutorul tău am reușit. Dacă nu erai tu nu stiu dacă aș fi reușit. Mulțumesc și că ai avut răbdare cu noi.</p>
-            <p class="tc-name">M.C. · Vânzătoare · Mesaj WhatsApp</p>
-            <p class="tc-note"><strong>Nota Ginei</strong>Proprietara așteptase 7 ani să primească ajutor la vânzare. Am analizat particularitățile casei și am clarificat cu ea pașii de urmat, ca să poată începe pregătirea vânzării.</p>
-          </div>
-        </article>
-
-        <article class="testimonial-card">
-          <div class="tc-top">
+          <div class="tc-photo-wrap">
+            <img class="tc-photo" src="prop-primaverii.png" alt="Spațiu comercial în Primăverii" loading="lazy">
             <span class="tc-badge">Închiriat</span>
           </div>
           <div class="tc-body">
-            <p class="tc-property">Alegerea unei locuințe de închiriat</p>
-            <p class="tc-text">Ești un om minunat și mi‑a plăcut din suflet să colaborez cu tine pentru alegerea locuinței. Te‑aș alege de fiecare dată! Mi‑a plăcut foarte mult că m‑ai ascultat, ai avut răbdare și ai înțeles exact ceea ce îmi doresc.<br>Recomand din suflet!<br>Îți mulțumesc din suflet pentru tot sprijinul și implicarea ta!</p>
-            <p class="tc-name">Ionela Ulmamei · Chiriașă · Recenzie Facebook</p>
-            <p class="tc-note"><strong>Nota Ginei</strong>Am reprezentat‑o exclusiv pe Ionela în căutarea unei locuințe de închiriat. Am pornit de la ce conta pentru ea și i‑am lăsat timp să aleagă.</p>
-          </div>
-        </article>
-
-        <article class="testimonial-card">
-          <div class="tc-top">
-            <span class="tc-badge">Închiriat</span>
-            
-          </div>
-          <div class="tc-body">
-            <p class="tc-property">Închirierea unui spațiu comercial</p>
-            <p class="tc-text">Am avut o experiență excelentă colaborând cu Gina Cozma. A dat dovadă de profesionalism, seriozitate și foarte multă implicare pe tot parcursul procesului. Comunicarea a fost mereu promptă și clară, iar toate informațiile oferite au fost corecte și transparente. Am apreciat în mod deosebit răbdarea, atenția la detalii și faptul că a înțeles foarte bine nevoile mele și a căutat soluția potrivită. S‑a ocupat cu seriozitate de fiecare etapă și mi‑a oferit siguranța că sunt pe mâini bune.</p>
+            <p class="tc-property">Spațiu comercial în Primăverii</p>
+            <p class="tc-text">Am avut o experiență excelentă colaborând cu Gina Cozma. A dat dovadă de profesionalism, seriozitate și foarte multă implicare pe tot parcursul procesului. Comunicarea a fost mereu promptă și clară. S‑a ocupat cu seriozitate de fiecare etapă și mi‑a oferit siguranța că sunt pe mâini bune.</p>
             <p class="tc-name">Ana B. · Proprietară · Recenzie Facebook</p>
             <p class="tc-note"><strong>Nota Ginei</strong>Am reprezentat‑o exclusiv pe Ana, în calitate de proprietară, la închirierea spațiului comercial. I‑am explicat opțiunile și am ținut legătura cu ea pe parcurs.</p>
           </div>
         </article>
 
         <article class="testimonial-card">
-          <div class="tc-top">
-            <span class="tc-badge">Vândut în 3 săptămâni</span>
-            
+          <div class="tc-photo-wrap">
+            <img class="tc-photo" src="prop-costinesti.jpg" alt="Casă în Costinești" loading="lazy">
+            <span class="tc-badge">Pregătirea vânzării</span>
           </div>
           <div class="tc-body">
-            <p class="tc-property">Apartament cu 3 camere în Militari</p>
-            <p class="tc-text">O recomand cu mare drag pe Gina Cozma! A fost extrem de profesionistă, proactivă și foarte prietenoasă pe tot parcursul colaborării. Ne‑a oferit consultanță excelentă în stabilirea prețului apartamentului, bazată pe piață și locație, a realizat fotografii foarte reușite și un tur virtual și s‑a ocupat de promovarea proprietății pe toate platformele importante, inclusiv Facebook și Instagram. Implicarea, seriozitatea și atenția la detalii au făcut ca întregul proces să fie mult mai ușor și plăcut. Mulțumim pentru tot sprijinul!</p>
-            <p class="tc-name">Andreea Călin · Proprietară · Recenzie Google</p>
-            <p class="tc-note"><strong>Nota Ginei</strong>Proprietarii încercaseră să vândă singuri aproximativ 3 luni. Am stabilit împreună prețul de listare și am preluat promovarea, vizionările și negocierile. Vânzarea s‑a încheiat în 3 săptămâni de la începerea colaborării.</p>
+            <p class="tc-property">Casă în Costinești</p>
+            <p class="tc-text">Gina și eu îți mulțumim din tot sufletul pentru că cu ajutorul tău am reușit. Dacă nu erai tu nu stiu dacă aș fi reușit. Mulțumesc și că ai avut răbdare cu noi.</p>
+            <p class="tc-name">M.C. · Vânzătoare · Mesaj WhatsApp</p>
+            <p class="tc-note"><strong>Nota Ginei</strong>Proprietara așteptase 7 ani să primească ajutor la vânzare. Am analizat particularitățile casei și am clarificat cu ea pașii de urmat.</p>
           </div>
         </article>
 
@@ -1080,7 +1082,7 @@ p, li { text-wrap: pretty; }
 
       <div class="carousel-nav">
         <div class="carousel-nav-left">
-          <span class="carousel-count"><span id="curr-slide">1</span> <span style="opacity:0.4">/ <span id="total-slides">6</span></span></span>
+          <span class="carousel-count"><span id="curr-slide">1</span> <span style="opacity:0.4">/ <span id="total-slides">4</span></span></span>
         </div>
         <div class="carousel-btns">
           <button class="carousel-btn" id="carousel-prev" aria-label="Testimonialul anterior"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M10 3L5 8l5 5"/></svg></button>
