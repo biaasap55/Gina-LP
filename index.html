@@ -428,7 +428,6 @@ body:has(.nav-toggle:checked) { overflow: hidden; }
   align-items: flex-start;
   overflow-x: auto;
   overflow-y: hidden;
-  transition: height 350ms ease;
   scroll-snap-type: x mandatory;
   gap: 32px;
   padding-bottom: 4px;
@@ -1285,14 +1284,10 @@ p, li { text-wrap: pretty; }
     nextBtn.disabled = track.scrollLeft >= maxScroll() - 4;
   }
   function fitHeight() {
-    var L = track.scrollLeft, R = L + track.clientWidth, m = 0;
-    cards.forEach(function(c) {
-      if (c.offsetLeft < R - 20 && c.offsetLeft + c.offsetWidth > L + 20) m = Math.max(m, c.offsetHeight);
-    });
+    var m = 0;
+    cards.forEach(function(c) { m = Math.max(m, c.offsetHeight); });
     if (m) track.style.height = (m + 4) + 'px';
   }
-  var fitTimer;
-  track.addEventListener('scroll', function() { clearTimeout(fitTimer); fitTimer = setTimeout(fitHeight, 120); }, {passive:true});
   window.addEventListener('resize', fitHeight);
   window.addEventListener('load', fitHeight);
   track.addEventListener('scroll', updateCount, {passive:true});
